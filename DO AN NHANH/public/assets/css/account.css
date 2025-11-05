@@ -1,0 +1,86 @@
+.account-wrapper {
+  min-height: calc(100vh - 120px);
+}
+
+.account-card {
+  background: rgba(18, 21, 27, 0.92);
+  border-radius: 1rem;
+  padding: 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.account-card h1,
+.account-card h2 {
+  font-weight: 700;
+}
+
+.avatar-frame {
+  width: 136px;
+  height: 136px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 193, 7, 0.6);
+  padding: 4px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 193, 7, 0.08);
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 193, 7, 0.18);
+  color: #ffc107;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.account-form .form-label {
+  font-weight: 600;
+}
+
+.account-form .form-control {
+  background: rgba(16, 18, 24, 0.95);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #e8eaed;
+}
+
+.account-form .form-control:focus {
+  border-color: rgba(255, 193, 7, 0.6);
+  box-shadow: none;
+}
+
+.account-card .text-muted,
+.account-card .form-text,
+.account-card dd {
+  color: rgba(255, 255, 255, 0.96) !important;
+}
+
+.avatar-thumbnail {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 193, 7, 0.5);
+}
+
+@media (max-width: 768px) {
+  .account-card {
+    padding: 1.25rem;
+  }
+
+  .avatar-frame {
+    width: 110px;
+    height: 110px;
+  }
+}

@@ -1,0 +1,317 @@
+/* === FILE: public/assets/css/about.css ===
+   Trang giới thiệu Yumix (ve.php) */
+:root {
+  --about-black: #0d0d0d;
+  --about-yellow: #fcd535;
+  --about-cream: #fff8e1;
+  --about-text: #232323;
+  --about-muted: rgba(35, 35, 35, 0.68);
+}
+
+body.about-page {
+  background: var(--about-cream);
+  color: var(--about-text);
+  font-family: 'Inter', 'Poppins', 'Roboto', 'Montserrat', sans-serif;
+}
+
+.about-main {
+  overflow: hidden;
+}
+
+.text-white-75 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.about-hero {
+  position: relative;
+  min-height: 70vh;
+  padding: 6rem 0;
+  background: var(--about-black) url("https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.about-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(13, 13, 13, 0.9), rgba(13, 13, 13, 0.7));
+  z-index: 0;
+}
+
+.about-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero h1 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.about-intro {
+  background: var(--about-cream);
+}
+
+.intro-gallery {
+  position: relative;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.intro-photo {
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 28px 60px rgba(13, 13, 13, 0.25);
+}
+
+.intro-photo.primary {
+  width: 100%;
+  aspect-ratio: 4/3;
+}
+
+.intro-photo.secondary {
+  position: absolute;
+  width: 58%;
+  aspect-ratio: 4/3;
+  bottom: -12%;
+  right: -8%;
+  border: 6px solid var(--about-cream);
+}
+
+.chef-badge {
+  position: absolute;
+  left: -14%;
+  bottom: 14%;
+  background: var(--about-yellow);
+  color: #0d0d0d;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 18px;
+}
+
+.chef-badge .badge-icon {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(13, 13, 13, 0.15);
+  font-size: 1.6rem;
+}
+
+.section-eyebrow {
+  letter-spacing: 0.3em;
+  font-size: 0.8rem;
+}
+
+.intro-items {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.intro-item {
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 18px 40px rgba(13, 13, 13, 0.08);
+}
+
+.intro-item p {
+  margin-bottom: 0;
+  color: var(--about-muted);
+}
+
+.about-reasons {
+  background: radial-gradient(circle at 10% 10%, rgba(252, 213, 53, 0.18), transparent 45%), var(--about-black);
+}
+
+.reason-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 20px;
+  padding: 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reason-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(252, 213, 53, 0.5);
+  box-shadow: 0 22px 45px rgba(13, 13, 13, 0.35);
+}
+
+.reason-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(252, 213, 53, 0.2);
+  color: var(--about-yellow);
+  font-size: 1.8rem;
+}
+
+.about-video {
+  background: #ffffff;
+}
+
+.video-card img {
+  border-radius: inherit;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-play-button {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0.15), rgba(13, 13, 13, 0.6));
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.video-play-button .play-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--about-yellow);
+  color: var(--about-black);
+  font-size: 2.2rem;
+  box-shadow: 0 16px 40px rgba(252, 213, 53, 0.5);
+}
+
+.video-play-button:hover {
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0.25), rgba(13, 13, 13, 0.7));
+  transform: scale(1.01);
+}
+
+.video-play-button:focus {
+  outline: none;
+}
+
+.about-page .stat-card {
+  border-radius: 22px;
+  padding: 1.75rem 1.5rem;
+  background: var(--about-cream);
+  border: 1px solid rgba(13, 13, 13, 0.08);
+  text-align: center;
+}
+
+.about-page .stat-value {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--about-black);
+}
+
+.about-page .stat-label {
+  color: var(--about-muted);
+  font-weight: 500;
+}
+
+/* Modal overrides */
+#aboutVideoModal .modal-content {
+  border-radius: 24px;
+}
+
+#aboutVideoModal .modal-header {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer tweaks for about page */
+body.about-page .footer-dark {
+  background: var(--about-black);
+  border-top: none;
+  padding-top: 5rem;
+  margin-top: 0;
+}
+
+body.about-page .footer-dark .brand-text {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+body.about-page .footer-links a,
+body.about-page .footer-dark p,
+body.about-page .footer-dark .text-muted {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+body.about-page .footer-title {
+  color: var(--about-yellow) !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .intro-photo.secondary {
+    position: static;
+    width: 70%;
+    margin: 1.5rem auto 0;
+    display: block;
+    border-width: 4px;
+  }
+
+  .chef-badge {
+    position: static;
+    margin: 1.5rem auto 0;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 5rem 0;
+    min-height: auto;
+  }
+
+  .about-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .intro-item {
+    padding: 1.25rem;
+  }
+
+  .reason-card {
+    padding: 1.5rem;
+  }
+
+  .about-page .stat-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-hero {
+    text-align: center;
+  }
+
+  .about-hero .btn {
+    width: 100%;
+  }
+
+  .section-eyebrow {
+    letter-spacing: 0.2em;
+  }
+
+  .reason-card,
+  .intro-item {
+    text-align: center;
+  }
+
+  .video-play-button .text {
+    font-size: 0.7rem;
+  }
+}

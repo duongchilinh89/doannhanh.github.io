@@ -1,0 +1,5 @@
+# === FILE: includes/.htaccess ===
+# Chặn truy cập trực tiếp vào thư mục includes
+Order Allow,Deny
+Deny from all
+

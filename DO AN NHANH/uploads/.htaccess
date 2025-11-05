@@ -1,0 +1,6 @@
+# === FILE: uploads/.htaccess ===
+# Ngăn thực thi PHP trong uploads để an toàn hơn
+<FilesMatch "\.(php|php[0-9]|phtml)$">
+  Deny from all
+</FilesMatch>
+
